@@ -27,6 +27,8 @@ map E2M4 lookup "HHUSTR_E2M4"
 {
 	next = "E2M5"
 	music = "MUS_E2M4"
+	IronlichSpecial
+	SpecialAction_LowerFloor
 }
 
 map E2M5 lookup "HHUSTR_E2M5"
